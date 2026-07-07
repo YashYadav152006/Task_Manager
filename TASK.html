@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="task.css">
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div id="left">
+                <h1>Task <span> Manager</span></h1>
+            </div>
+            <div id="right">
+                <button id="theme">
+                    <div id="btnc">
+
+                    </div>Dark Mode
+                </button>
+            </div>
+        </nav>
+        <hr>
+        <div id="task">
+            <h2>01-ADD TASK</h2>
+            <hr>
+
+            <form>
+                <div id="labels">
+                    <div class="box">
+                        <label>Task Title</label>
+                        <input type="text" id="taskt" placeholder="e.g. Submit DOM Assignment">
+                    </div>
+
+                    <div class="box">
+                        <label>Category</label>
+
+                        <select id="category">
+                            <option>Work</option>
+                            <option>Study</option>
+                            <option>Personal</option>
+                            <option>Urgent</option>
+                        </select>
+                    </div>
+
+                    <div class="box">
+                        <button id="addtask">+ Add Task</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+
+        <div id="tasksection">
+            <h2>02-TASK LIST</h2>
+            <hr>
+            <div id="searcharea">
+                <input type="text" id="searchinput" placeholder="Search Task...">
+
+                <select id="filtercat">
+
+                    <option disabled>All Categories</option>
+                    <option>Work</option>
+                    <option>Study</option>
+                    <option>Personal</option>
+                    <option>Urgent</option>
+                </select>
+
+                <button id="clr">Clear All</button>
+            </div>
+
+            <div class="stats">
+                <span class="stat">Pending: <strong id="pending">0</strong></span>
+                <span class="stat">Completed: <strong id="completed">0</strong></span>
+
+            </div>
+            <div id="taskcon">
+                <p class="empty"> No tasks yet - add one above.</p>
+            </div>
+        </div>
+
+        <div id="attributes">
+            <h2>03 - ATTRIBUTES VS PROPERTIES DEMO</h2>
+            <hr>
+            <p>Type in the box below, then click the buttons to see
+                how value (property) and getAttribute("value")(attribute)
+                behave differently.</p>
+
+            <div id="demoirow">
+                <input type="text" id="inputs" value="Hello">
+                <button id="checkBtn">Check value vs attributes</button>
+            </div>
+            <p id="output">Output will appear here...</p>
+        </div>
+
+        <div id="event">
+            <h2>04 - EVENT BUBBLING & CAPTURING DEMO</h2>
+            <hr>
+
+            <p>Click the button inside. Watch the log to see capturing fire top-down, then bubbling fire bottom-up.</p>
+
+            <div id="grandparent">
+                grandparent
+                <div id="parent">
+                    <p>parent</p>
+                    <button id="child">Child Button</button>
+                </div>
+            </div>
+
+            <div id="demo">
+                <button id="clearlog">Clear Log</button>
+            </div>
+            <pre id="log"> Event log will appear here...</pre>
+
+        </div>
+
+        <div id="render">
+            <h2>05 - BROWSER RENDERING PIPELINE</h2>
+            <hr>
+            <div id="renderrow">
+                <div id="stage" class="render0">HTML</div>
+                <div id="stage" class="render0">Parsing</div>
+                <div id="stage" class="render0">Tokenization</div>
+                <div id="stage" class="render1">DOM Tree</div>
+                <div id="stage" class="render0">CSS</div>
+                <div id="stage" class="render1">CSSOM Tree</div>
+                <div id="stage" class="render1">DOM + CSSOM</div>
+                <div id="stage" class="render0">Render Tree</div>
+                <div id="stage" class="render0">Layout</div>
+                <div id="stage" class="render0">Paint</div>
+                <div id="stage" class="render0">Composite</div>
+            </div>
+        </div>
+        <div id="bottom">
+            <p>Built with HTML , CSS & JAVASCRIPT - DOM </p>
+
+        </div>
+
+    </main>
+    <script src="task.js"></script>
+</body>
+
+</html>
